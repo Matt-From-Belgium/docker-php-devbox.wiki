@@ -17,4 +17,4 @@ The easiest way is to download the compiled image through docker hub:
 ## PLEASE NOTE:
 There is no MySQL server included in this image. A Docker container should do one thing and do it well, so this is a webserver with PHP functionality. PHP Mysql libraries are being installed in this container but you will need to connect to another container running MySQL Server. You will probably use docker-compose for this.
 
-If you are looking for an example on how to do this please take a look at https://github.com/Matt-From-Belgium/docker-drupal-testenv 
+If you are looking for an example on how to do this please take a look at https://github.com/Matt-From-Belgium/docker-drupal-dev 
