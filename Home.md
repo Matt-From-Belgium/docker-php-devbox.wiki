@@ -13,3 +13,6 @@ The easiest way is to download the compiled image through docker hub:
 - make sure docker engine is installed
 - run the image using 'docker run matthiasba/docker-php-devbox'
 - You can log into command prompt by using docker exec -it <<containerid>> /bin/bash
+
+## PLEASE NOTE:
+## There is no MySQL server included in this image. A Docker container should do one thing and do it well, so this is a webserver with PHP functionality. PHP Mysql libraries are being installed in this container but you will neet to connect to another container running MySQL Server. You will probably use docker-compose for this.
